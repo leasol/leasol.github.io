@@ -598,6 +598,35 @@
         width: 155px;
       }
     }
+
+    /* The two flagship apps lead the homepage on every screen size. */
+    .hero-shell { display: block; min-height: 0; }
+    .hero-left { padding: 8px 0 26px; }
+    .hero-badge { font-size: .76rem; letter-spacing: .12em; }
+    h1 { font-size: clamp(2.6rem, 5vw, 4.4rem); max-width: none; }
+    .hero-intro { max-width: 760px; }
+    .featured-apps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+    .featured-app { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 24px; padding: 32px; border-radius: 28px; border: 1px solid #fff; box-shadow: 0 16px 40px #18264212; }
+    .featured-drawfind { background: linear-gradient(135deg, #fff7e6, #fffdf8); }
+    .featured-famousquiz { background: linear-gradient(135deg, #eee7ff, #faf8ff); }
+    .featured-icon { width: 112px; height: 112px; border-radius: 25px; object-fit: cover; box-shadow: 0 8px 24px #18264222; }
+    .featured-eyebrow { font-size: .68rem; font-weight: 800; letter-spacing: .09em; color: #5d5372; line-height: 1.5; }
+    .featured-copy h2 { font-size: clamp(1.7rem, 2.5vw, 2.3rem); margin: 8px 0; text-align: left; letter-spacing: -.04em; }
+    .featured-copy p { margin: 0; line-height: 1.55; color: #4b5262; }
+    .featured-downloads { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 12px; }
+    .featured-downloads a { flex: 1; display: flex; justify-content: space-between; gap: 16px; background: #172034; color: white; text-decoration: none; padding: 15px 20px; border-radius: 12px; font-weight: 700; }
+    .featured-downloads a:hover { background: #49338a; }
+    .featured-downloads a:focus-visible { outline: 3px solid #7856d8; outline-offset: 4px; }
+    @media (max-width: 760px) {
+      .featured-apps { grid-template-columns: 1fr; gap: 16px; }
+      .featured-app { padding: 24px; grid-template-columns: 80px minmax(0, 1fr); gap: 18px; }
+      .featured-icon { width: 80px; height: 80px; border-radius: 18px; }
+      .hero-intro { flex-direction: row; text-align: left; }
+      .featured-downloads a { padding: 14px; font-size: .9rem; }
+    }
+    [hidden] { display: none !important; }
+    .catalog-platform { display: flex; align-items: center; gap: .75rem; margin: 1rem 0; font-weight: 600; }
+    .catalog-platform select { padding: .4rem .65rem; border: 1px solid #bac4d5; border-radius: .5rem; color: inherit; font: inherit; background: white; }
   </style>
 </head>
 
@@ -609,55 +638,45 @@
       <section class="hero">
         <div class="hero-shell">
           <div class="hero-left">
-            <div class="hero-badge">✨ Playful apps, polished design, addictive quiz experiences</div>
+            <div class="hero-badge">LEA SOL APPS · FEATURED PICKS</div>
 
             <h1>
-              Apps that feel
-              <span class="hero-highlight">fun instantly.</span>
+              A little creativity.
+              <span class="hero-highlight">A lot of fun.</span>
             </h1>
 
             <div class="hero-intro hero-subtitle">
               <img src="icons/lea.jpg" alt="Lea Sol Bokobza">
               <p>
-                I'm Lea Sol Bokobza — a mobile developer building visually rich quiz games and creative utility apps
-                designed to surprise people, keep them engaged, and make every tap feel satisfying.
+                I'm Lea Sol Bokobza. Discover Draw &amp; Find and Celebrity Quiz — creativity and curiosity, ready for your phone.
               </p>
             </div>
 
-            <div class="hero-actions">
-              <a class="primary-btn" href="#quiziverseSection">Explore Quiziverse</a>
-              <a class="secondary-btn" href="mailto:SoldarCompany@gmail.com">✉️ Contact Me</a>
-            </div>
 
-            <div class="hero-stats">
-              <div class="stat-pill">🎯 Quiz games</div>
-              <div class="stat-pill">📱 iOS + Google Play</div>
-              <div class="stat-pill">✨ Designed to hook instantly</div>
-            </div>
           </div>
 
-          <div class="hero-right">
-            <div class="hero-glow"></div>
-
-            <div class="showcase-card showcase-main">
-              <img src="icons/com.soldar.quiziverse.png" alt="Quiziverse" />
-              <div class="showcase-label">Quiziverse</div>
-            </div>
-
-            <div class="showcase-card showcase-secondary">
-              <img src="icons/com.soldar.logoquiz.png" alt="Logo Quiz 2026" />
-              <div class="showcase-label">Logo Quiz 2026</div>
-            </div>
-
-            <div class="showcase-card showcase-third">
-              <img src="icons/com.soldar.famousquiz.png" alt="Quiz Celebs Game 2026" />
-              <div class="showcase-label">Celebs Game 2026</div>
-            </div>
+          <div class="featured-apps" id="featuredApps" aria-label="Featured apps">
+            <article class="featured-app featured-drawfind" data-app-id="com.soldar.drawfind">
+              <img class="featured-icon" src="icons/com.soldar.drawfind.png" alt="Draw &amp; Find app icon" width="112" height="112" />
+              <div class="featured-copy"><div class="featured-eyebrow">MAKE SOMETHING FUN</div><h2>Draw &amp; Find</h2><p>Draw, play, and let your creativity lead the way.</p></div>
+              <div class="featured-downloads">
+                <a data-store="app_store_url" href="https://apps.apple.com/app/id6786622307" target="_blank" rel="noopener noreferrer" aria-label="Download Draw &amp; Find on the App Store">App Store <span aria-hidden="true">↗</span></a>
+                <a data-store="google_play_url" href="https://play.google.com/store/apps/details?id=com.soldar.drawfind" target="_blank" rel="noopener noreferrer" aria-label="Get Draw &amp; Find on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="featured-app featured-famousquiz" data-app-id="com.soldar.famousquiz">
+              <img class="featured-icon" src="icons/com.soldar.famousquiz.png" alt="Celebrity Quiz app icon" width="112" height="112" />
+              <div class="featured-copy"><div class="featured-eyebrow">PUT YOUR KNOWLEDGE TO THE TEST</div><h2>Celebrity Quiz</h2><p>Recognize the faces. Guess the stars. Find your next quiz obsession.</p></div>
+              <div class="featured-downloads">
+                <a data-store="app_store_url" href="https://apps.apple.com/app/id6745571998" target="_blank" rel="noopener noreferrer" aria-label="Download Celebrity Quiz on the App Store">App Store <span aria-hidden="true">↗</span></a>
+                <a data-store="google_play_url" href="https://play.google.com/store/apps/details?id=com.soldar.famousquiz" target="_blank" rel="noopener noreferrer" aria-label="Get Celebrity Quiz on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
           </div>
         </div>
 
         <div class="hero-bottom-strip">
-          <div class="hero-strip-title">A quick look at the universe</div>
+          <div class="hero-strip-title">More to explore</div>
           <div class="hero-preview-grid">
             <a class="hero-preview-item" data-app-id="com.soldar.famousquiz" href="#quiziverseSection">
               <img src="icons/com.soldar.famousquiz.png" alt="Celebs Game" />
@@ -702,6 +721,14 @@
         </p>
       </div>
 
+      <label class="catalog-platform">Show apps for
+        <select id="catalogPlatform" disabled>
+          <option value="all">All platforms</option>
+          <option value="ios">App Store</option>
+          <option value="android">Google Play</option>
+        </select>
+      </label>
+      <p id="catalogError" role="status" hidden>The app directory couldn’t load. <a href="">Reload the page</a></p>
       <div class="apps-grid" id="quizGrid"></div>
     </section>
 
@@ -728,14 +755,14 @@
     }
 
     // Map from app id -> rendered card element (populated after loadApps)
-    const appCardMap = {};
+    const appCardMap = new Map();
 
     // Handle preview item clicks: scroll to the card and pulse it
     document.querySelectorAll('.hero-preview-item[data-app-id]').forEach(item => {
       item.addEventListener('click', (e) => {
         e.preventDefault();
         const appId = item.dataset.appId;
-        const card = appCardMap[appId];
+        const card = appCardMap.get(appId);
         if (card) {
           card.scrollIntoView({ behavior: 'smooth', block: 'center' });
           card.classList.remove('highlight-pulse');
@@ -749,272 +776,126 @@
       });
     });
 
+    function localIcon(url) {
+      const icon = new URL(url);
+      return icon.pathname + icon.search;
+    }
+
     async function loadApps() {
       try {
-        const data = {
-          "developer": "Lea Sol Bokobza",
-          "developer_google_play_id": "6683676916228216712",
-          "apps": [
-            {
-              "id": "com.soldar.famousquiz",
-              "update": false,
-              "quiz": true,
-              "name": "Quiz: Celebs Game 2026",
-              "app_store_url": "https://apps.apple.com/app/id6745571998",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.famousquiz",
-              "answers": "actorquiz"
-            },
-            {
-              "id": "com.soldar.mindblow",
-              "update": false,
-              "quiz": true,
-              "name": "MindBlow: Solve Image Riddles",
-              "app_store_url": "https://apps.apple.com/app/id6745507197",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.mindblow",
-              "answers": "mindblowquiz"
-            },
-            {
-              "id": "com.soldar.stereotypequiz",
-              "update": false,
-              "quiz": true,
-              "name": "World Faces",
-              "app_store_url": "https://apps.apple.com/app/id6747153287",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.stereotypequiz",
-              "answers": "steretypesquiz"
-            },
-            {
-              "id": "com.soldar.flagquiz",
-              "update": false,
-              "quiz": true,
-              "name": "Quiz: Flags of Our World",
-              "app_store_url": "https://apps.apple.com/app/id6747153050",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.flagquiz",
-              "answers": "flagsquiz"
-            },
-            {
-              "id": "com.soldar.logoquiz",
-              "update": false,
-              "quiz": true,
-              "name": "Logo Quiz 2026",
-              "app_store_url": "https://apps.apple.com/app/id6745572091",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.logoquiz",
-              "answers": "logoquiz"
-            },
-            {
-              "id": "com.soldar.emojiquiz",
-              "update": false,
-              "quiz": true,
-              "name": "Quiz: Emoji Madness",
-              "app_store_url": "https://apps.apple.com/app/id6747152800",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.emojiquiz",
-              "answers": "emojiquiz"
-            },
-            {
-              "id": "com.soldar.impossiblequiz",
-              "update": false,
-              "quiz": true,
-              "name": "Quiz: Impossible Animal Hybrid",
-              "app_store_url": "https://apps.apple.com/app/id6748075443",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.impossiblequiz",
-              "answers": "impossiblequiz"
-            },
-            {
-              "id": "com.soldar.creaturequiz",
-              "update": false,
-              "quiz": true,
-              "name": "Quiz: Name 'Em All",
-              "app_store_url": "https://apps.apple.com/app/id6748075464",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.creaturequiz",
-              "answers": "pokemonquiz"
-            },
-            {
-              "id": "com.soldar.landmarksquiz",
-              "update": false,
-              "quiz": true,
-              "name": "Quiz: Landmarks",
-              "app_store_url": "https://apps.apple.com/app/id6749217364",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.landmarksquiz",
-              "answers": "landmarksquiz"
-            },
-            {
-              "id": "com.soldar.carlogoquiz",
-              "update": false,
-              "quiz": true,
-              "name": "Logo Drive: Car Challenge",
-              "app_store_url": "https://apps.apple.com/app/id6749352556",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.carlogoquiz",
-              "answers": "carlogoquiz"
-            },
-            {
-              "id": "com.soldar.babysitters",
-              "update": false,
-              "quiz": false,
-              "name": "Babysitter - Find Help Nearby",
-              "app_store_url": "https://apps.apple.com/app/id6745571892",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.babysitters"
-            },
-            {
-              "id": "com.soldar.famous_graves",
-              "update": false,
-              "quiz": false,
-              "name": "Who's Dead?",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.famous_graves",
-              "app_store_url": "https://apps.apple.com/app/id6748740151"
-            },
-            {
-              "id": "com.soldar.actorsid",
-              "update": false,
-              "quiz": false,
-              "name": "Actor ID",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.actorsid",
-              "app_store_url": "https://apps.apple.com/app/id6754832629"
-            },
-            {
-              "id": "com.soldar.horoscope",
-              "update": false,
-              "quiz": false,
-              "name": "Daily Horoscope",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.horoscope",
-              "app_store_url": null
-            },
-            {
-              "id": "com.soldar.qetflix",
-              "update": false,
-              "quiz": true,
-              "name": "Qetflix: TV/Movie Quiz",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.qetflix",
-              "app_store_url": "https://apps.apple.com/app/id6755079029",
-              "answers": "qetflix"
-            },
-            {
-              "id": "com.soldar.soccerquiz",
-              "update": false,
-              "quiz": true,
-              "name": "Soccer Quiz",
-              "app_store_url": "https://apps.apple.com/app/id6756229243",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.soccerquiz",
-              "answers": "soccerquiz"
-            },
-            {
-              "id": "com.soldar.gotquiz",
-              "update": false,
-              "quiz": true,
-              "name": "Quiz of Thrones",
-              "app_store_url": "https://apps.apple.com/app/id6756920097",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.gotquiz",
-              "answers": "gotquiz"
-            },
-            {
-              "id": "com.soldar.celebritybirthdays",
-              "update": false,
-              "quiz": false,
-              "name": "Celebrity Birthdays",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.celebritybirthdays",
-              "app_store_url": "https://apps.apple.com/app/id6756229599"
-            },
-            {
-              "id": "com.soldar.drawfind",
-              "update": false,
-              "quiz": false,
-              "name": "Draw & Find",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.drawfind",
-              "app_store_url": "https://apps.apple.com/app/id6786622307"
-            },
-            {
-              "id": "com.soldar.wornontv",
-              "update": false,
-              "quiz": false,
-              "name": "Worn on TV",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.wornontv",
-              "app_store_url": "https://apps.apple.com/app/id6794114618"
-            },
-            {
-              "id": "com.soldar.famouscouples",
-              "update": false,
-              "quiz": false,
-              "name": "Famous Couples",
-              "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.famouscouples",
-              "app_store_url": "https://apps.apple.com/app/id6794114689"
-            },
-            {
-              "id": "com.soldar.dragonquiz",
-              "update": false,
-              "quiz": true,
-              "name": "DragonBall Quiz",
-              "app_store_url": "",
-              "google_play_url": "",
-              "answers": "dragonquiz"
-            }
-          ]
-        };
+        const response = await fetch('apps.json', { cache: 'no-cache' });
+        if (!response.ok) throw new Error('Unable to load app directory');
+        const data = await response.json();
+        const appleDevice = /iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent);
+        const platformPicker = document.getElementById('catalogPlatform');
 
         const quizGrid = document.getElementById("quizGrid");
         const appsGrid = document.getElementById("appsGrid");
 
-        quizGrid.innerHTML = "";
-        appsGrid.innerHTML = "";
+        const headliners = ["com.soldar.drawfind", "com.soldar.famousquiz"];
+        const available = data.apps.filter(app => app.app_store_url || app.google_play_url);
+        const randomizedApps = [...available.filter(app => headliners.includes(app.id)),
+          ...shuffleArray(available.filter(app => !headliners.includes(app.id)))];
 
-        const randomizedApps = shuffleArray(data.apps);
+        function renderCatalog() {
+          quizGrid.replaceChildren();
+          appsGrid.replaceChildren();
+          appCardMap.clear();
+          const platform = platformPicker.value;
+          const useApple = platform === 'ios' || (platform === 'all' && appleDevice);
+          randomizedApps.forEach(app => {
+            if (platform === 'ios' && !app.app_store_url) return;
+            if (platform === 'android' && !app.google_play_url) return;
+            const title = useApple && app.app_store_name ? app.app_store_name : app.name;
+            const artwork = localIcon((useApple && app.app_store_icon_url) || app.icon_url);
+            const preview = document.querySelector(`.hero-preview-item[data-app-id="${CSS.escape(app.id)}"]`);
+            if (preview) {
+              preview.querySelector('img').src = artwork;
+              preview.querySelector('img').alt = '';
+              preview.querySelector('div').textContent = title;
+            }
+            const card = document.createElement("div");
+            card.className = "app-card";
+            card.dataset.appId = app.id;
 
-        randomizedApps.forEach(app => {
-          const card = document.createElement("div");
-          card.className = "app-card";
-          card.dataset.appId = app.id;
+            // Register in map for preview-click scrolling
+            appCardMap.set(app.id, card);
 
-          // Register in map for preview-click scrolling
-          appCardMap[app.id] = card;
+            const icon = document.createElement("img");
+            icon.src = artwork;
+            icon.loading = "lazy";
+            icon.className = "app-icon";
+            icon.alt = "";
+            card.appendChild(icon);
 
-          const icon = document.createElement("img");
-          icon.src = "icons/" + app.id + ".png";
-          icon.className = "app-icon";
-          icon.alt = app.name;
-          card.appendChild(icon);
+            const name = document.createElement("div");
+            name.className = "app-name";
+            name.textContent = title;
+            card.appendChild(name);
 
-          const name = document.createElement("div");
-          name.className = "app-name";
-          name.textContent = app.name;
-          card.appendChild(name);
+            const buttons = document.createElement("div");
+            buttons.className = "store-buttons";
 
-          const buttons = document.createElement("div");
-          buttons.className = "store-buttons";
+            if (platform !== 'ios' && app.google_play_url) {
+              const gp = document.createElement("a");
+              gp.href = app.google_play_url;
+              gp.setAttribute('aria-label', app.name + ' on Google Play');
+              gp.target = "_blank";
+              gp.rel = "noopener noreferrer";
 
-          if (app.google_play_url) {
-            const gp = document.createElement("a");
-            gp.href = app.google_play_url;
-            gp.target = "_blank";
-            gp.rel = "noopener noreferrer";
+              const gpImg = document.createElement("img");
+              gpImg.src = "https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg";
+              gpImg.alt = "Get it on Google Play";
 
-            const gpImg = document.createElement("img");
-            gpImg.src = "https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg";
-            gpImg.alt = "Get it on Google Play";
+              gp.appendChild(gpImg);
+              buttons.appendChild(gp);
+            }
 
-            gp.appendChild(gpImg);
-            buttons.appendChild(gp);
+            if (platform !== 'android' && app.app_store_url) {
+              const ios = document.createElement("a");
+              ios.href = app.app_store_url;
+              ios.setAttribute('aria-label', (app.app_store_name || app.name) + ' on the App Store');
+              ios.target = "_blank";
+              ios.rel = "noopener noreferrer";
+
+              const iosImg = document.createElement("img");
+              iosImg.src = "https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg";
+              iosImg.alt = "Download on the App Store";
+
+              ios.appendChild(iosImg);
+              buttons.appendChild(ios);
+            }
+
+            card.appendChild(buttons);
+
+            if (app.quiz) {
+              quizGrid.appendChild(card);
+            } else {
+              appsGrid.appendChild(card);
+            }
+          });
+          document.querySelectorAll('.hero-preview-item').forEach(item => {
+            item.hidden = !appCardMap.has(item.dataset.appId);
+          });
+        }
+
+        for (const article of document.querySelectorAll('.featured-app[data-app-id]')) {
+          const app = available.find(entry => entry.id === article.dataset.appId);
+          if (!app) { article.hidden = true; continue; }
+          const title = appleDevice && app.app_store_name ? app.app_store_name : app.name;
+          article.querySelector('.featured-icon').src = localIcon((appleDevice && app.app_store_icon_url) || app.icon_url);
+          article.querySelector('h2').textContent = title;
+          for (const link of article.querySelectorAll('.featured-downloads a')) {
+            const url = app[link.dataset.store];
+            if (url) link.href = url;
+            else link.hidden = true;
           }
-
-          if (app.app_store_url) {
-            const ios = document.createElement("a");
-            ios.href = app.app_store_url;
-            ios.target = "_blank";
-            ios.rel = "noopener noreferrer";
-
-            const iosImg = document.createElement("img");
-            iosImg.src = "https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg";
-            iosImg.alt = "Download on the App Store";
-
-            ios.appendChild(iosImg);
-            buttons.appendChild(ios);
-          }
-
-          card.appendChild(buttons);
-
-          if (app.quiz) {
-            quizGrid.appendChild(card);
-          } else {
-            appsGrid.appendChild(card);
-          }
-        });
+        }
+        platformPicker.addEventListener('change', renderCatalog);
+        renderCatalog();
+        platformPicker.disabled = false;
       } catch (err) {
+        document.getElementById('catalogError').hidden = false;
         console.error(err);
       }
     }

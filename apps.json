@@ -1,196 +1,494 @@
 {
-    "developer": "Lea Sol Bokobza",
-    "developer_google_play_id": "6683676916228216712",
-    "apps": [
-        {
-            "id": "com.soldar.famousquiz",
-            "update": true,
-            "quiz": true,
-            "name": "Quiz: Celebs Game 2026",
-            "app_store_url": "https://apps.apple.com/app/id6745571998",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.famousquiz",
-            "answers": "actorquiz"
-        },
-        {
-            "id": "com.soldar.mindblow",
-            "update": false,
-            "quiz": true,
-            "name": "MindBlow: Solve Image Riddles",
-            "app_store_url": "https://apps.apple.com/app/id6745507197",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.mindblow",
-            "answers": "mindblowquiz"
-        },
-        {
-            "id": "com.soldar.stereotypequiz",
-            "update": false,
-            "quiz": true,
-            "name": "World Faces",
-            "app_store_url": "https://apps.apple.com/app/id6747153287",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.stereotypequiz",
-            "answers": "steretypesquiz"
-        },
-        {
-            "id": "com.soldar.flagquiz",
-            "update": false,
-            "quiz": true,
-            "name": "Quiz: Flags of Our World",
-            "app_store_url": "https://apps.apple.com/app/id6747153050",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.flagquiz",
-            "answers": "flagsquiz"
-        },
-        {
-            "id": "com.soldar.logoquiz",
-            "update": false,
-            "quiz": true,
-            "name": "Logo Quiz 2026",
-            "app_store_url": "https://apps.apple.com/app/id6745572091",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.logoquiz",
-            "answers": "logoquiz"
-        },
-        {
-            "id": "com.soldar.emojiquiz",
-            "update": false,
-            "quiz": true,
-            "name": "Quiz: Emoji Madness",
-            "app_store_url": "https://apps.apple.com/app/id6747152800",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.emojiquiz",
-            "answers": "emojiquiz"
-        },
-        {
-            "id": "com.soldar.impossiblequiz",
-            "update": false,
-            "quiz": true,
-            "name": "Quiz: Impossible Animal Hybrid",
-            "app_store_url": "https://apps.apple.com/app/id6748075443",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.impossiblequiz",
-            "answers": "impossiblequiz"
-        },
-        {
-            "id": "com.soldar.creaturequiz",
-            "update": false,
-            "quiz": true,
-            "name": "Quiz: Name 'Em All",
-            "app_store_url": "https://apps.apple.com/app/id6748075464",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.creaturequiz",
-            "answers": "pokemonquiz"
-        },
-        {
-            "id": "com.soldar.landmarksquiz",
-            "update": false,
-            "quiz": true,
-            "name": "Quiz: Landmarks",
-            "app_store_url": "https://apps.apple.com/app/id6749217364",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.landmarksquiz",
-            "answers": "landmarksquiz"
-        },
-        {
-            "id": "com.soldar.carlogoquiz",
-            "update": false,
-            "quiz": true,
-            "name": "Logo Drive: Car Challenge",
-            "app_store_url": "https://apps.apple.com/app/id6749352556",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.carlogoquiz",
-            "answers": "carlogoquiz"
-        },
-        {
-            "id": "com.soldar.babysitters",
-            "update": false,
-            "quiz": false,
-            "name": "Babysitter - Find Help Nearby",
-            "app_store_url": "https://apps.apple.com/app/id6745571892",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.babysitters"
-        },
-        {
-            "id": "com.soldar.famous_graves",
-            "update": false,
-            "quiz": false,
-            "name": "Who's Dead?",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.famous_graves",
-            "app_store_url": "https://apps.apple.com/app/id6748740151"
-        },
-        {
-            "id": "com.soldar.actorsid",
-            "update": false,
-            "quiz": false,
-            "name": "Actor ID",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.actorsid",
-            "app_store_url": "https://apps.apple.com/app/id6754832629"
-        },
-        {
-            "id": "com.soldar.horoscope",
-            "update": false,
-            "quiz": false,
-            "name": "Daily Horoscope",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.horoscope",
-            "app_store_url": null
-        },
-        {
-            "id": "com.soldar.qetflix",
-            "update": false,
-            "quiz": true,
-            "name": "Qetflix: TV/Movie Quiz",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.qetflix",
-            "app_store_url": "https://apps.apple.com/app/id6755079029",
-            "answers": "qetflix"
-        },
-        {
-            "id": "com.soldar.soccerquiz",
-            "update": false,
-            "quiz": true,
-            "name": "Soccer Quiz",
-            "app_store_url": "https://apps.apple.com/app/id6756229243",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.soccerquiz",
-            "answers": "soccerquiz"
-        },
-        {
-            "id": "com.soldar.gotquiz",
-            "update": false,
-            "quiz": true,
-            "name": "Quiz of Thrones",
-            "app_store_url": "https://apps.apple.com/app/id6756920097",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.gotquiz",
-            "answers": "gotquiz"
-        },
-        {
-            "id": "com.soldar.celebritybirthdays",
-            "update": false,
-            "quiz": false,
-            "name": "Celebrity Birthdays",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.celebritybirthdays",
-            "app_store_url": "https://apps.apple.com/app/id6756229599"
-        },
-        {
-            "id": "com.soldar.drawfind",
-            "update": false,
-            "quiz": false,
-            "name": "Draw & Find",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.drawfind",
-            "app_store_url": "https://apps.apple.com/app/id6786622307"
-        },
-        {
-            "id": "com.soldar.wornontv",
-            "update": false,
-            "quiz": false,
-            "name": "Worn on TV",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.wornontv",
-            "app_store_url": "https://apps.apple.com/app/id6794114618"
-        },
-        {
-            "id": "com.soldar.famouscouples",
-            "update": false,
-            "quiz": false,
-            "name": "Famous Couples",
-            "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.famouscouples",
-            "app_store_url": "https://apps.apple.com/app/id6794114689"
-        },
-        {
-            "id": "com.soldar.dragonquiz",
-            "update": false,
-            "quiz": true,
-            "name": "DragonBall Quiz",
-            "app_store_url": "",
-            "google_play_url": "",
-            "answers": "dragonquiz"
-        }
-    ]
+  "developer": "Lea Sol Bokobza",
+  "developer_google_play_id": "6683676916228216712",
+  "apps": [
+    {
+      "id": "com.soldar.famousquiz",
+      "update": true,
+      "quiz": true,
+      "name": "Celebrity Super Quiz 2027",
+      "app_store_url": "https://apps.apple.com/app/id6745571998",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.famousquiz",
+      "answers": "actorquiz",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.famousquiz.png?v=9ab79fb60575",
+      "icon_sha256": "9ab79fb6057502460f6c6cab43a4694a5e6ebe780148047530d8c023216fe3b9",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.famousquiz.png?v=e7e010a175a4",
+      "app_store_icon_sha256": "e7e010a175a4e7d9269f166c4ad91bf384ecf9a0f6d42ae6e93779188eb21aee",
+      "app_store_name": "Celebrity Super Quiz 2027"
+    },
+    {
+      "id": "com.soldar.mindblow",
+      "update": false,
+      "quiz": true,
+      "name": "Mindblow: Picture Riddle Quiz",
+      "app_store_url": "https://apps.apple.com/app/id6745507197",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.mindblow",
+      "answers": "mindblowquiz",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.mindblow.png?v=0db3cda06461",
+      "icon_sha256": "0db3cda06461b6a65c8d61c3e3aa0b2ecc4d796c8fee101be107556c92267fb2",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.mindblow.png?v=49c73260f60d",
+      "app_store_icon_sha256": "49c73260f60d40a4e7f69e451c0643bc6c136eec97766b963ee68cd4def5a3b4",
+      "app_store_name": "Mindblow: Picture Riddle Quiz"
+    },
+    {
+      "id": "com.soldar.stereotypequiz",
+      "update": false,
+      "quiz": true,
+      "name": "Quiz: What Country Am I From?",
+      "app_store_url": "https://apps.apple.com/app/id6747153287",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.stereotypequiz",
+      "answers": "steretypesquiz",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.stereotypequiz.png?v=5cfa68c45dba",
+      "house_ad": {
+        "id": "com.soldar.stereotypequiz",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/worldfaces-af7729d5008fbe20.mp4",
+        "sha256": "af7729d5008fbe20bba73bbe72e2c01ed56edb0e732c5e6b92e83d8219ac3aed",
+        "bytes": 3518097,
+        "duration_seconds": 10
+      },
+      "icon_sha256": "5cfa68c45dba6ead77f1a9dfd002b8394347ea7be7f4ac6c0d837b542c871dd3",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.stereotypequiz.png?v=36eccd388411",
+      "app_store_icon_sha256": "36eccd3884115f676cdc1e172d0dde187b7ed72354751a8ff9d229241252de3b",
+      "app_store_name": "Quiz: What Country Am I From?"
+    },
+    {
+      "id": "com.soldar.flagquiz",
+      "update": false,
+      "quiz": true,
+      "name": "Quiz: Flags of The World",
+      "app_store_url": "https://apps.apple.com/app/id6747153050",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.flagquiz",
+      "answers": "flagsquiz",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.flagquiz.png?v=a5f633e0e930",
+      "house_ad": {
+        "id": "com.soldar.flagquiz",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/flagquiz-7c1cb79f76f9ae75.mp4",
+        "sha256": "7c1cb79f76f9ae75279225902f21ad0a2623c645dea52ca932ceac0bf26b957a",
+        "bytes": 3830984,
+        "duration_seconds": 10
+      },
+      "icon_sha256": "a5f633e0e9301084c2d7414ce6de3aece278654c2d79275f30c6343ddb314143",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.flagquiz.png?v=962d241aa3dc",
+      "app_store_icon_sha256": "962d241aa3dc9cd573e02007659be7b5eb1055daaab8f8b3ead587c3bbfd3708",
+      "app_store_name": "Quiz: Flags of Our World"
+    },
+    {
+      "id": "com.soldar.logoquiz",
+      "update": false,
+      "quiz": true,
+      "name": "Logo Quiz 2027",
+      "app_store_url": "https://apps.apple.com/app/id6745572091",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.logoquiz",
+      "answers": "logoquiz",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.logoquiz.png?v=0aba476ca96f",
+      "house_ad": {
+        "id": "com.soldar.logoquiz",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/logoquiz-6d06530795b883f1.mp4",
+        "sha256": "6d06530795b883f1eb55b8cf00f2cbda37a5cfaf5eb3bcbecbcc288ed595f4c4",
+        "bytes": 4089049,
+        "duration_seconds": 10
+      },
+      "icon_sha256": "0aba476ca96f41f3646533813baa524e0864ca1696f9d20bd47fb74a80e7524c",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.logoquiz.png?v=84e00791d769",
+      "app_store_icon_sha256": "84e00791d769b8fa83b835b8056a11d500faec5946fe24e5ee6b5e61185219cc",
+      "app_store_name": "Logo Quiz Pro 2026"
+    },
+    {
+      "id": "com.soldar.emojiquiz",
+      "update": false,
+      "quiz": true,
+      "name": "Quiz: Emoji Madness",
+      "app_store_url": "https://apps.apple.com/app/id6747152800",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.emojiquiz",
+      "answers": "emojiquiz",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.emojiquiz.png?v=2fa4346f8a96",
+      "house_ad": {
+        "id": "com.soldar.emojiquiz",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/emojiquiz-8097cd63caa87928.mp4",
+        "sha256": "8097cd63caa8792824e01fecf847583564b71e9b6a060dd64e4e8be6fbeef1a6",
+        "bytes": 3509372,
+        "duration_seconds": 10
+      },
+      "icon_sha256": "2fa4346f8a96bf5653c55bf1737ce04c0e8a61f95a7fb127e103972b873bd89b",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.emojiquiz.png?v=4000c8443b46",
+      "app_store_icon_sha256": "4000c8443b46af5b23cf236c933a48b6c56793ac031da406a5b87815f784b88e",
+      "app_store_name": "Quiz: Emoji Madness"
+    },
+    {
+      "id": "com.soldar.impossiblequiz",
+      "update": false,
+      "quiz": true,
+      "name": "Quiz: Impossible Animal Hybrid",
+      "app_store_url": "https://apps.apple.com/app/id6748075443",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.impossiblequiz",
+      "answers": "impossiblequiz",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.impossiblequiz.png?v=4cfd0f53d81a",
+      "house_ad": {
+        "id": "com.soldar.impossiblequiz",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/impossibleanimals-3633930cf6fc9f1c.mp4",
+        "sha256": "3633930cf6fc9f1c6d96d1c05dab521c90a640685e36f9a99b9e47da0b7d231d",
+        "bytes": 4756845,
+        "duration_seconds": 10
+      },
+      "icon_sha256": "4cfd0f53d81a8645047eca78c83d4c023f3a3e286c09391589164d4c38320799",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.impossiblequiz.png?v=67ee9e48e659",
+      "app_store_icon_sha256": "67ee9e48e65992cff37283ec539dd46c3f017f34ed117d77459daa40c337b1b0",
+      "app_store_name": "Quiz: Impossible Animal Hybrid"
+    },
+    {
+      "id": "com.soldar.creaturequiz",
+      "update": false,
+      "quiz": true,
+      "name": "Quiz: Name 'Em All!",
+      "app_store_url": "https://apps.apple.com/app/id6748075464",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.creaturequiz",
+      "answers": "pokemonquiz",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.creaturequiz.png?v=8892b2baaa47",
+      "house_ad": {
+        "id": "com.soldar.creaturequiz",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/pokemonquiz-7fb655b646047b56.mp4",
+        "sha256": "7fb655b646047b566234574e31714461cdc09baa48e07f325dc9e6c711c9045a",
+        "bytes": 4183038,
+        "duration_seconds": 10
+      },
+      "icon_sha256": "8892b2baaa47044aed7d6aa59c3e1c2ac8899c158b747e5f524c52b23738b615",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.creaturequiz.png?v=9f6819645a8a",
+      "app_store_icon_sha256": "9f6819645a8a8358412dc9c6dea2c6338a01017018e918e6ac7ff5af50427e18",
+      "app_store_name": "Quiz: Name 'Em All!"
+    },
+    {
+      "id": "com.soldar.landmarksquiz",
+      "update": false,
+      "quiz": true,
+      "name": "Who is it? 2027",
+      "app_store_url": "https://apps.apple.com/app/id6749217364",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.landmarksquiz",
+      "answers": "landmarksquiz",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.landmarksquiz.png?v=1ac53bd149e2",
+      "icon_sha256": "1ac53bd149e25e364223cf660916d2262aa6aadd49acfbd896460130a2657c67",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.landmarksquiz.png?v=962d241aa3dc",
+      "app_store_icon_sha256": "962d241aa3dc9cd573e02007659be7b5eb1055daaab8f8b3ead587c3bbfd3708",
+      "app_store_name": "Quiz: Landmarks"
+    },
+    {
+      "id": "com.soldar.carlogoquiz",
+      "update": false,
+      "quiz": true,
+      "name": "Logo Drive: Car Challenge",
+      "app_store_url": "https://apps.apple.com/app/id6749352556",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.carlogoquiz",
+      "answers": "carlogoquiz",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.carlogoquiz.png?v=5f1be1bd9127",
+      "house_ad": {
+        "id": "com.soldar.carlogoquiz",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/logodrive-4a831a7ba166ba5a.mp4",
+        "sha256": "4a831a7ba166ba5a114aa1e0e37eca81996638c2a7032725217984b745e21a2a",
+        "bytes": 3700143,
+        "duration_seconds": 10
+      },
+      "icon_sha256": "5f1be1bd91275b3a0dd062cab55314c6045655905b76e6415c4c0ba3d6e65c85",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.carlogoquiz.png?v=afc5cc8aa1cc",
+      "app_store_icon_sha256": "afc5cc8aa1cc1f7ac8a078d3325953ca1cf0d5dbcdf4b0c93630e4acc11329d7",
+      "app_store_name": "Logo Drive: Car Challenge"
+    },
+    {
+      "id": "com.soldar.babysitters",
+      "update": false,
+      "quiz": false,
+      "name": "Babysitter - Find Help Nearby",
+      "app_store_url": "https://apps.apple.com/app/id6745571892",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.babysitters",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.babysitters.png?v=57ef96d86f49",
+      "icon_sha256": "57ef96d86f49d43712e767430928f02869a9dcf108a6018534480e3b8e586667",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.babysitters.png?v=947e92e9276e",
+      "app_store_icon_sha256": "947e92e9276e6a9efdde8374e53535f633e41f40cebde93f2a450480f2acfd9c",
+      "app_store_name": "Babysitter - Find Help Nearby"
+    },
+    {
+      "id": "com.soldar.famous_graves",
+      "update": false,
+      "quiz": false,
+      "name": "Celebrity: Alive or Dead?",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.famous_graves",
+      "app_store_url": "https://apps.apple.com/app/id6748740151",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.famous_graves.png?v=81dde202c751",
+      "house_ad": {
+        "id": "com.soldar.famous_graves",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/famousgraves-62c02ee9fe531bc1.mp4",
+        "sha256": "62c02ee9fe531bc19d6d70289a5f35f3150d70df378467d4fb91f013e3f2ce6f",
+        "bytes": 4118572,
+        "duration_seconds": 10
+      },
+      "icon_sha256": "81dde202c75113c2b370f0d6e4809c92b98a8f7f4347860430eab65fbd432bcb",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.famous_graves.png?v=1dcf697e7733",
+      "app_store_icon_sha256": "1dcf697e77338908030baf053081cf8c801572c2e172e4ed4a11ea083999ba29",
+      "app_store_name": "Who's Dead: Celeb Death Check"
+    },
+    {
+      "id": "com.soldar.actorsid",
+      "update": false,
+      "quiz": false,
+      "name": "Actor ID: Celebrity Finder",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.actorsid",
+      "app_store_url": "https://apps.apple.com/app/id6754832629",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.actorsid.png?v=f6946742387d",
+      "house_ad": {
+        "id": "com.soldar.actorsid",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/actorid-d22052d4e5785696.mp4",
+        "sha256": "d22052d4e57856964db1107303654407167d8e460a2910e7f47e331af2556fad",
+        "bytes": 3136261,
+        "duration_seconds": 10
+      },
+      "icon_sha256": "f6946742387dd32e94e18614917d606832f30f6eccd81725b2af4a65256197de",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.actorsid.png?v=944dfa5d8685",
+      "app_store_icon_sha256": "944dfa5d86857b8bf91bfd3e72ba390996cc3a5d3d8e7e7193011a7de890a283",
+      "app_store_name": "Actor ID: Celebrity Finder"
+    },
+    {
+      "id": "com.soldar.horoscope",
+      "update": false,
+      "quiz": false,
+      "name": "Horoscope",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.horoscope",
+      "app_store_url": null,
+      "icon_url": "https://quiziverse.app/icons/com.soldar.horoscope.png?v=746ccc7cf941",
+      "house_ad": {
+        "id": "com.soldar.horoscope",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/horoscope-812402cda3e52e6a.mp4",
+        "sha256": "812402cda3e52e6a7d0e49f81ed51021b772e58081309d072c0d0d8c3d32a129",
+        "bytes": 3577783,
+        "duration_seconds": 10
+      },
+      "icon_sha256": "746ccc7cf941ae6b3a294beccceae5af2ac93aa4f9a9604e39398529c44e7948"
+    },
+    {
+      "id": "com.soldar.qetflix",
+      "update": false,
+      "quiz": true,
+      "name": "Qetflix: TV & Movies Quiz",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.qetflix",
+      "app_store_url": "https://apps.apple.com/app/id6755079029",
+      "answers": "qetflix",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.qetflix.png?v=22ae6e5305c4",
+      "house_ad": {
+        "id": "com.soldar.qetflix",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/qetflix-b646281b457d2de1.mp4",
+        "sha256": "b646281b457d2de17608aa81a24bfbc71c41578753054f7bc35b314e72575d8f",
+        "bytes": 3486143,
+        "duration_seconds": 10
+      },
+      "icon_sha256": "22ae6e5305c456f3d7189a24a44db727e6ad8335575a84721b14ad229ac4bc39",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.qetflix.png?v=b8cd2ce9fd50",
+      "app_store_icon_sha256": "b8cd2ce9fd50c1dd4cb597b166d692335b2310d1630cc7df2ea5feb822d42f27",
+      "app_store_name": "Qetflix: TV/Movie Quiz"
+    },
+    {
+      "id": "com.soldar.soccerquiz",
+      "update": false,
+      "quiz": true,
+      "name": "Soccer Quiz: Football Clubs",
+      "app_store_url": "https://apps.apple.com/app/id6756229243",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.soccerquiz",
+      "answers": "soccerquiz",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.soccerquiz.png?v=2488211a937e",
+      "house_ad": {
+        "id": "com.soldar.soccerquiz",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/soccerquiz-952b684855ddc0e6.mp4",
+        "sha256": "952b684855ddc0e68c83b7f9fb2fc84e8ed1a6952d7d34da1d5130752be1f21f",
+        "bytes": 4637671,
+        "duration_seconds": 10
+      },
+      "icon_sha256": "2488211a937edde7992f0b923de2d6947206138d81309b7644f95a858cee71e4",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.soccerquiz.png?v=14030ad1bcbd",
+      "app_store_icon_sha256": "14030ad1bcbda9ada91b84857c4b2439f3f5eb837346c9aad59bc69362c3bc1e",
+      "app_store_name": "Soccer Quiz: Football Clubs"
+    },
+    {
+      "id": "com.soldar.gotquiz",
+      "update": false,
+      "quiz": true,
+      "name": "Quiz of Thrones",
+      "app_store_url": "https://apps.apple.com/app/id6756920097",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.gotquiz",
+      "answers": "gotquiz",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.gotquiz.png?v=1e43a7bebf8f",
+      "house_ad": {
+        "id": "com.soldar.gotquiz",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/quizofthrones-d99ded31f2563f08.mp4",
+        "sha256": "d99ded31f2563f08ae4c48effa993b2ffb5b68293501ca84f28255d6eeb6750d",
+        "bytes": 4730399,
+        "duration_seconds": 10
+      },
+      "icon_sha256": "1e43a7bebf8f1cb548ad3f193326bc39bfb74de4cb96b445a4ff6c384126f940",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.gotquiz.png?v=173130f8c5d7",
+      "app_store_icon_sha256": "173130f8c5d7a59a19a08bba63cc3539159f135c39d861a25bebc59c38faefe9",
+      "app_store_name": "Quiz of Thrones: GOT & HOTD"
+    },
+    {
+      "id": "com.soldar.celebritybirthdays",
+      "update": false,
+      "quiz": false,
+      "name": "Famous Celebrity Birthdays",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.celebritybirthdays",
+      "app_store_url": "https://apps.apple.com/app/id6756229599",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.celebritybirthdays.png?v=644955e53cc3",
+      "icon_sha256": "644955e53cc3c6d793b95b4e67cb4f3c4845eaaef5e2a14b0e3d1de4159691ed",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.celebritybirthdays.png?v=f335b60e18d2",
+      "app_store_icon_sha256": "f335b60e18d231e27e824017d3e9817e81a9f8edf42d7c7d4244c1f79520ec81",
+      "app_store_name": "Famous Celebrity Birthdays"
+    },
+    {
+      "id": "com.soldar.drawfind",
+      "update": false,
+      "quiz": false,
+      "name": "Draw & Find: Multiplayer Game",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.drawfind",
+      "app_store_url": "https://apps.apple.com/app/id6786622307",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.drawfind.png?v=9d85af02d63b",
+      "icon_sha256": "9d85af02d63b001c302ed3239c117413602a628076e5742048684d46b17b22ad",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.drawfind.png?v=16ffb710f9de",
+      "app_store_icon_sha256": "16ffb710f9deed0c3d653e7b29f7cc1817f66dc495c7cab9bebb5dc24706e9a2",
+      "app_store_name": "Draw & Find: Multiplayer Game"
+    },
+    {
+      "id": "com.soldar.wornontv",
+      "update": false,
+      "quiz": false,
+      "name": "Worn By The Stars",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.wornontv",
+      "app_store_url": "https://apps.apple.com/app/id6794114618",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.wornontv.png?v=92183dc46e41",
+      "house_ad": {
+        "id": "com.soldar.wornontv",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/wornbythestars-0eb95e4fc5f14c31.mp4",
+        "sha256": "0eb95e4fc5f14c3135a20b183b6f4f5a3e497023bda19e0dede90a623ea590bb",
+        "bytes": 4046405,
+        "duration_seconds": 10
+      },
+      "icon_sha256": "92183dc46e41fddabf95630d86f9cd086ec23b8d16f17d422cafc86f0cf6f11c",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.wornontv.png?v=ee4622a3b1ca",
+      "app_store_icon_sha256": "ee4622a3b1ca355303954008001b3a5db04762ba8897a0d73d9e1e115b5bb0fd",
+      "app_store_name": "Worn By The Stars"
+    },
+    {
+      "id": "com.soldar.famouscouples",
+      "update": false,
+      "quiz": false,
+      "name": "Famous Celebrity Couples",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.famouscouples",
+      "app_store_url": "https://apps.apple.com/app/id6794114689",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.famouscouples.png?v=a5a900444812",
+      "icon_sha256": "a5a900444812ed766d7a2e9de919932d84870ecd8e1d7e97bbfe8c72a09d50cc",
+      "app_store_icon_url": "https://quiziverse.app/icons/ios/com.soldar.famouscouples.png?v=e3fe0157a677",
+      "app_store_icon_sha256": "e3fe0157a677f725272cc92ee189aa3ab1e3dc07793f1954cbf2ca855f697adc",
+      "app_store_name": "Famous Couples: Who Dates Who"
+    },
+    {
+      "id": "com.soldar.dragonquiz",
+      "update": false,
+      "quiz": true,
+      "name": "Dragon Quiz: Fan Trivia",
+      "app_store_url": null,
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.dragonquiz",
+      "answers": "dragonquiz",
+      "icon_url": "https://quiziverse.app/icons/com.soldar.dragonquiz.png?v=515c67738066",
+      "house_ad": {
+        "id": "com.soldar.dragonquiz",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/dragonquiz-36e4000b40bd8bb7.mp4",
+        "sha256": "36e4000b40bd8bb7fa17a50e43789142c1d69930d77f43c4729af963c8db73d2",
+        "bytes": 5738576,
+        "duration_seconds": 10
+      },
+      "icon_sha256": "515c67738066e3ef0ce69a9e6725ae15d093e11c819e2c9170984ddd2130da3c"
+    },
+    {
+      "id": "com.soldar.animaldoku",
+      "name": "Zoodoku 2027",
+      "update": false,
+      "quiz": false,
+      "app_store_url": null,
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.critterquest.game",
+      "house_ad": {
+        "id": "com.soldar.animaldoku",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/wildoku-be22aecb1d7557a4.mp4",
+        "sha256": "be22aecb1d7557a4d2836dccb48579b4535401b648f46a459d0955bbd36ddc45",
+        "bytes": 3302303,
+        "duration_seconds": 8
+      },
+      "icon_url": "https://quiziverse.app/icons/com.soldar.animaldoku.png?v=4d8fcda537ff",
+      "icon_sha256": "4d8fcda537ffa75e3460209f048967eda6c35ad5e14a90666cb8afccc3f76f22"
+    },
+    {
+      "id": "com.leasol.songscape",
+      "name": "Picture Song 2027",
+      "update": false,
+      "quiz": true,
+      "app_store_url": null,
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.leasol.songscape",
+      "house_ad": {
+        "id": "com.soldar.songscape",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/pictruesong-e54f97203902a88d.mp4",
+        "sha256": "e54f97203902a88de240e07ef85d9d68e04f34cd27e47c0015367914289e8688",
+        "bytes": 5707759,
+        "duration_seconds": 10
+      },
+      "icon_url": "https://quiziverse.app/icons/com.leasol.songscape.png?v=fa180e8e73cc",
+      "icon_sha256": "fa180e8e73ccb3e2454653eea5448de818d69db45509a49188334c500972f985"
+    },
+    {
+      "id": "com.soldar.bedtimestories",
+      "name": "Children's Bedtime Stories",
+      "update": false,
+      "quiz": false,
+      "app_store_url": null,
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.bedtimestories",
+      "house_ad": {
+        "id": "com.soldar.bedtimestories",
+        "enabled": true,
+        "video_url": "https://cdn.quiziverse.app/house-ads/videos/childrenstories-e95e73c09a1d126d.mp4",
+        "sha256": "e95e73c09a1d126d4906820666eae7a4db571d7b4983427826257a59859631b4",
+        "bytes": 2582841,
+        "duration_seconds": 10
+      },
+      "icon_url": "https://quiziverse.app/icons/com.soldar.bedtimestories.png?v=60209c0e2630",
+      "icon_sha256": "60209c0e2630db01d712421b121dcc22be45a99f4536833ee8950c914f5cae46"
+    },
+    {
+      "id": "com.soldar.infinitebowling",
+      "quiz": false,
+      "update": false,
+      "name": "Cosmic Infinite Bowling",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.soldar.infinitebowling",
+      "app_store_url": null,
+      "icon_url": "https://quiziverse.app/icons/com.soldar.infinitebowling.png?v=b30e285938fa",
+      "icon_sha256": "b30e285938fadde4fde8cd3800b77e47e253eaf15e2692086436f27661159ac0"
+    },
+    {
+      "id": "com.tidestudio.blocktide",
+      "quiz": false,
+      "update": false,
+      "name": "Block Tide",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.tidestudio.blocktide",
+      "app_store_url": null,
+      "icon_url": "https://quiziverse.app/icons/com.tidestudio.blocktide.png?v=e25dbe62f107",
+      "icon_sha256": "e25dbe62f1075e11a6856d3207ccd8adfc8f4e233e7b4329f553c387d0001de1"
+    }
+  ]
 }
